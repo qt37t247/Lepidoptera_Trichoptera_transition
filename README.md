@@ -20,6 +20,7 @@ The python script can be run in the conda environment with "ncbi-datasets-cli" a
 The results is listed in the excel sheet ("Genome_list_12032026.xlsx") that is color-coded and sorted based on the phylogeny (Kawahara et al., 2019 and Frandsen et al., 2024).
 
 Kawahara, A. Y., Plotkin, D., Espeland, M., Meusemann, K., Toussaint, E. F., Donath, A., ... & Breinholt, J. W. (2019). Phylogenomics reveals the evolutionary timing and pattern of butterflies and moths. Proceedings of the National Academy of Sciences, 116(45), 22657-22663.
+
 Frandsen, P. B., Holzenthal, R. W., Espeland, M., Breinholt, J., Thomas Thorpe, J. A., Simon, S., ... & Zhou, X. (2024). Phylogenomics recovers multiple origins of portable case making in caddisflies (Insecta: Trichoptera), nature’s underwater architects. Proceedings of the Royal Society B, 291(2026), 20240514.
 
 
